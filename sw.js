@@ -1,6 +1,6 @@
 const files=["index.html","app.webmanifest","pip-192.png","pip-512.png"]
 const prefix='pip-me:'+self.registration.scope+':'
-const cacheName=prefix+'d67f04441bafe96a'
+const cacheName=prefix+'ae6fd2b75c1d1552'
 const urls=files.map(f=>new URL(f,self.registration.scope).href)
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(cacheName)
